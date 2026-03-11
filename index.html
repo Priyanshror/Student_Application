@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Performance Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN / REGISTER SECTION -->
+
+<div class="auth-container" id="authSection">
+
+<h2 id="formTitle">Login</h2>
+
+<input type="text" id="name" placeholder="Full Name" class="hidden">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()" id="loginBtn">Login</button>
+
+<p id="toggleText">
+Don't have an account?
+<a href="#" onclick="showRegister()">Register</a>
+</p>
+
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div class="dashboard hidden" id="dashboard">
+
+<header>
+
+<h1>Student Performance Management System</h1>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+<div class="container">
+
+<h2>Add Student Record</h2>
+
+<input type="text" id="studentName" placeholder="Student Name">
+
+<input type="number" id="math" placeholder="Math Marks">
+
+<input type="number" id="science" placeholder="Science Marks">
+
+<input type="number" id="english" placeholder="English Marks">
+
+<input type="number" id="attendance" placeholder="Attendance %">
+
+<button onclick="addStudent()">Add Student</button>
+
+<input type="text" id="search" placeholder="Search Student..." onkeyup="searchStudent()">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Math</th>
+<th>Science</th>
+<th>English</th>
+<th>Total</th>
+<th>Grade</th>
+<th>Attendance</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
